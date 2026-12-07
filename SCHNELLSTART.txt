@@ -44,7 +44,7 @@
       → Oder: SpringBootBasicTag3Application.java ausführen
    
    Im Terminal:
-      cd SpringBootBasic-Tag3
+      cd Tag-3-spring-boot-Basic-Spring-Web-MVC-main
       mvn spring-boot:run
 
 

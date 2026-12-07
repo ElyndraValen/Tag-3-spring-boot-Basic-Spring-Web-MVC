@@ -66,7 +66,7 @@ SpringBootBasic-Tag3/
 ```bash
 # In NetBeans: File → Open Project
 # Oder im Terminal:
-cd SpringBootBasic-Tag3
+cd Tag-3-spring-boot-Basic-Spring-Web-MVC-main
 ```
 
 ### 2. Projekt starten
